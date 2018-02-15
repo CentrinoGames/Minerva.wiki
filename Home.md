@@ -20,7 +20,7 @@
 * Set password MySQL parameters.
 * Open file Master.ini in "Conf" folder.
 * Set [logindb],[server1db],[server2db] password= "pass here"
-* Run Project Binaries fiels master.exe, login.exe, channel.exe.
+* Run Project Binaries master.exe, login.exe, channel.exe.
 
 ## 4- Install Client and StartGame.
 
